@@ -26,3 +26,8 @@ GitHub Pages로 게시되며, 주소는 `https://berrytrip0506.github.io/aprilsh
 ## 사진 출처
 
 페이지의 사진은 모두 에이프릴스 홈 제공(네이버 플레이스·에어비앤비 업주 등록 사진)입니다.
+
+## 게시(publish) 방식
+
+이 저장소의 실제 페이지는 **`gh-pages` 브랜치**에서 게시됩니다(GitHub Pages → Source: `gh-pages` / `/`).
+`main`은 원본 보관용입니다. 내용을 고친 뒤에는 두 브랜치에 같은 `index.html`을 올려야 사이트에 반영됩니다.
